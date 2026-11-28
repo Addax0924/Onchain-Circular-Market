@@ -1,10 +1,10 @@
-# Onchain Tariff Market
+# Onchain Circular Market
 
 English · [中文](README.zh.md)
 
 ## Protocol summary
 
-Onchain Tariff Market is a decentralized on-chain marketplace that uses dynamic, refundable retention and governance by both buyers and sellers to keep funds circulating.
+Onchain Circular Market is a decentralized on-chain marketplace that uses dynamic, refundable retention and governance by both buyers and sellers to keep funds circulating.
 
 Part of each sale's proceeds is retained, and retained funds are returned in full through later purchases. The protocol applies a dynamic retention to net selling surplus. As a seller's surplus rises, it temporarily retains part of new sale proceeds. Later purchases by the same participant reduce that surplus and return held funds accordingly. Once the surplus reaches zero, all retained funds are returned.
 
@@ -18,11 +18,11 @@ Each trade pays a rights fee of about 1% to the public Vault and mints non-trans
 
 ## 1. System overview
 
-Onchain Tariff Market records commerce in one settlement token. Each economic account binds an immutable Account Owner–Merchant pair. Selling creates a surplus; buying reduces a surplus or creates a deficit. Positive surplus is constrained by a deposit-backed capacity and a dynamic retention. When that account later buys, retained funds can offset its payment within the protocol's rules.
+Onchain Circular Market records commerce in one settlement token. Each economic account binds an immutable Account Owner–Merchant pair. Selling creates a surplus; buying reduces a surplus or creates a deficit. Positive surplus is constrained by a deposit-backed capacity and a dynamic retention. When that account later buys, retained funds can offset its payment within the protocol's rules.
 
 Each trade also pays a rights fee of about 1% to the public Vault. The trade mints annual seats for the Account Owners on the buyer and seller sides. Seats begin voting in the next round, and both sides must participate in governing the Market. The design makes sustained surplus bear a stronger capital requirement while rotating governance weight toward recent participants.
 
-“Tariff” in the project name is a brand, not a description of a tax. The mechanism is a temporary, refundable retention of sale proceeds inside the protocol; it is not a legal tax and is not protocol revenue. Rights are minted in proportion to protocol trading volume.
+The mechanism is a temporary, refundable retention of sale proceeds inside the protocol; it is not a legal tax and is not protocol revenue. Rights are minted in proportion to protocol trading volume.
 
 Some code identifiers keep historical names: `taxableSurplus` is the Retainable Surplus, `curveTax` / `accountCurveTax` quote the retention curve, `baseTaxRate` is the base retention rate, `sellerPoints` holds retained funds, and the `TaxRefunded` event reports retained funds being returned.
 
