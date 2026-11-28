@@ -1,10 +1,10 @@
-# Onchain Tariff Market
+# Onchain Circular Market
 
 English · [中文](README.zh.md)
 
 ## Protocol summary
 
-Onchain Tariff Market is a decentralized on-chain marketplace that uses deposit-backed surplus limits and governance by both buyers and sellers to keep funds circulating.
+Onchain Circular Market is a decentralized on-chain marketplace that uses deposit-backed surplus limits and governance by both buyers and sellers to keep funds circulating.
 
 Every seller account posts a deposit. Its net selling surplus may grow only up to a capacity proportional to that deposit, and the deposit can be withdrawn only after the surplus has been spent back to zero. The seller receives all proceeds after the rights fee; the deposit carries the commitment to keep funds moving.
 
@@ -18,11 +18,11 @@ Each trade pays a rights fee of about 1% to the public Vault and mints non-trans
 
 ## 1. System overview
 
-Onchain Tariff Market records commerce in one settlement token. Each economic account binds an immutable Account Owner–Merchant pair. Selling creates a surplus; buying reduces a surplus or creates a deficit. Positive surplus is limited by a deposit-backed capacity, and the deposit is released only after the surplus is gone.
+Onchain Circular Market records commerce in one settlement token. Each economic account binds an immutable Account Owner–Merchant pair. Selling creates a surplus; buying reduces a surplus or creates a deficit. Positive surplus is limited by a deposit-backed capacity, and the deposit is released only after the surplus is gone.
 
 Each trade also pays a rights fee of about 1% to the public Vault. The trade mints annual seats for the Account Owners on the buyer and seller sides. Seats begin voting in the next round, and both sides must participate in governing the Market. The design makes sustained surplus bear a capital requirement while rotating governance weight toward recent participants.
 
-"Tariff" in the project name is a brand, not a description of a tax. The protocol takes no cut of sale proceeds other than the 1% rights fee. Rights are minted in proportion to protocol trading volume.
+The seller receives the full net proceeds after the rights fee. Rights are minted in proportion to protocol trading volume.
 
 ## 2. Core architecture
 

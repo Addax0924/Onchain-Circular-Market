@@ -1,4 +1,4 @@
-# Onchain Tariff Market
+# Onchain Circular Market
 
 This context names the economic and governance identities used by the market so
 their responsibilities remain distinct across settlement and voting code.
